@@ -1,0 +1,6 @@
+.env
+northwind-rag-agent/data/northwind.db
+__pycache__/
+*.pyc
+northwind-rag-agent/data/faiss_index/
+northwind-rag-agent/.venv/
