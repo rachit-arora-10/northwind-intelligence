@@ -31,22 +31,24 @@ The multi-hop question is the key demo — the agent first queries the DB to fin
 ---
 
 ## Architecture
+```
 User Question (natural language)
-↓
-LangChain Agent (create_agent)
-Model: llama-3.3-70b via Groq
-↓
-┌────────────────────────────┐
-│  Tool Router (LLM decides) │
-└────────────────────────────┘
-↓                ↓
-SQL Tools          RAG Tool
-(SQLite /          (FAISS +
-Northwind DB)      sentence-transformers)
-↓                ↓
-Combined Answer with Source Attribution
-↓
-Streamlit UI (chat + reasoning panel)
+        ↓
+   LangChain Agent (create_agent)
+   Model: llama-3.3-70b via Groq
+        ↓
+   ┌────────────────────────────┐
+   │  Tool Router (LLM decides) │
+   └────────────────────────────┘
+        ↓                ↓
+  SQL Tools          RAG Tool
+  (SQLite /          (FAISS +
+  Northwind DB)      sentence-transformers)
+        ↓                ↓
+   Combined Answer with Source Attribution
+        ↓
+   Streamlit UI (chat + reasoning panel)
+```
 
 ---
 
@@ -65,9 +67,10 @@ Streamlit UI (chat + reasoning panel)
 ---
 
 ## Project Structure
+```
 northwind-rag-agent/
 ├── agent/
-│   ├── init.py
+│   ├── __init__.py
 │   ├── core.py          # Agent setup — create_agent, system prompt, tool wiring
 │   ├── sql_tool.py      # SQLDatabaseToolkit → SQL tools
 │   └── rag_tool.py      # FAISS retriever wrapped as a LangChain Tool
@@ -83,6 +86,7 @@ northwind-rag-agent/
 ├── ingest.py            # One-time script: embed docs → FAISS index
 ├── requirements.txt
 └── .env                 # GROQ_API_KEY (not committed)
+```
 
 ---
 
