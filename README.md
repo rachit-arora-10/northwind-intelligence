@@ -96,7 +96,7 @@ northwind-rag-agent/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/yourusername/northwind-intelligence.git
+git clone https://github.com/rachit-arora-10/northwind-intelligence.git
 cd northwind-intelligence/northwind-rag-agent
 ```
 
