@@ -2,6 +2,8 @@
 
 A production-style AI agent that answers business questions in natural language by combining SQL database queries with RAG (Retrieval-Augmented Generation) over internal documents — built with LangChain, Groq, FAISS, and Streamlit.
 
+![Demo](northwind-rag-agent/assets/demo.png)
+
 ---
 
 ## What It Does
